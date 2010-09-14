@@ -1,1 +1,56 @@
-Welcome to the configfile wiki!
+h1. Welcome to ConfigFile
+
+{{>toc}}
+
+ConfigFile is a configuration file parser and writer library for Haskell.
+
+The ConfigFile module works with configuration files in a standard format that is easy for the user to edit, easy for the programmer to work with, yet remains powerful and flexible.  It is inspired by, and compatible with, Python's ConfigParser module.  It uses files that resemble Windows .INI-style files, but with numerous improvements.
+
+ConfigFile provides simple calls to both read and write config files.  It's possible to make a config file parsable by this module, the Unix shell, and make.
+
+
+h2. Starting Points
+
+* "ConfigFile API Documentation":http://hackage.haskell.org/packages/archive/ConfigFile/latest/doc/html/Data-ConfigFile.html -- the reference to ConfigFile; more available from the "ConfigFile Hackage Page":http://hackage.haskell.org/package/ConfigFile
+* "File format":http://hackage.haskell.org/packages/archive/ConfigFile/latest/doc/html/Data-ConfigFile.html#4
+
+Using This Site:
+
+* [[Editing Wiki Pages|site:WikiEditing]]
+* [[Reporting Bugs|site:ReportingBugs]]
+* [[Account questions|site:AccountQuestions]], such as recovering a lost password, logging in, etc.
+* "Other Software.Complete.Org Projects":/software/projects
+* [[More Information on Software.Complete.Org|site:]]
+
+
+h2. Downloads: Source and Binaries
+
+
+* *Source downloads are available* from the "ConfigFile Hackage Page":http://hackage.haskell.org/package/ConfigFile
+* The latest development trees are available via Git; see below.
+* You can find Debian packages from the "ConfigFile Debian Page":http://packages.debian.org/src:haskell-configfile.
+* RPMs and packages for many other Linux and BSD distributions are also included with your distribution.
+
+
+h2. Contributing to ConfigFile
+
+
+You can always download the source from the Downloads page and attach diffs.  But it's far better, both for you and for me, if you use Git.
+
+Please see our [[5-Minute Git Guide|site:GitGuide]].  You can check out the ConfigFile repository with:
+
+<pre>git clone git://git.complete.org/configfile</pre>
+
+You can also help by [[adding information to this wiki|site:WikiEditing]].
+
+
+h2. Mailing List
+
+
+I encourage the use of the "haskell-cafe":http://haskell.org/mailman/listinfo/haskell-cafe mailing list for questions and discussions about ConfigFile.  Gmane has made available excellent "archives":http://news.gmane.org/gmane.comp.lang.haskell.cafe of this list as well.
+
+
+h2. Forums
+
+
+Hosted right here on this site -- just click the Forums tab above.
