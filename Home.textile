@@ -1,3 +1,7 @@
+h1. New maintainer needed
+
+John Goerzen no longer maintains ConfigFile.  If you would like to take it over, please let me know.
+
 h1. Welcome to ConfigFile
 
 ConfigFile is a configuration file parser and writer library for Haskell.
